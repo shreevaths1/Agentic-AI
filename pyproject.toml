@@ -1,0 +1,25 @@
+[project]
+name = "langchainupdated"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "RaccoonLord", email = "srivathsa.kalyan@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "langchain>=1.7.0",
+    "langchain-community>=0.4.2",
+    "langchain-google-genai>=4.6.0",
+    "langchain-groq>=1.2.1",
+    "langchain-openai>=1.8.10",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+langchainupdated = "langchainupdated:main"
+
+[build-system]
+requires = ["uv_build>=0.13.16,<0.14.0"]
+build-backend = "uv_build"
